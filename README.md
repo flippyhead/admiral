@@ -1,3 +1,5 @@
+
+
 # Admiral
 
 Admiral is a command line utility for managing AWS CloudFormation and OpsWorks stacks, and for deploying applications to EC2 instances. Admiral is modular in design -- you include just the modules you need, dependencies are automatically resolved.
@@ -23,7 +25,7 @@ Install one of the above modules then from your command line:
 
     $ admiral help
 
-To see a list of available module subcommands and options.
+To see a list of available module subcommands and options. If a module uses `Admiral::Base`, its tasks also accept `--environment` (or `ADMIRAL_ENV`), defaulting to `production`.
 
 ## Contributing
 
